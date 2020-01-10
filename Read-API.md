@@ -27,6 +27,11 @@ The result will be like this
     "name": "Horizon: Zero Dawn",
     "players": 1,
     "_id": "5e1837939781db4d055afafb"
+  },
+  {
+    "name": "CTR",
+    "players": 7,
+    "_id": "5e183d4333e63f6731d70b47"
   }
 ]
 ```
@@ -38,4 +43,22 @@ To retrieve a single value call `games/:id`, i.e. `games/5e18372d9781db4d055afaf
   "players": 1,
   "_id": "5e18372d9781db4d055afaf9"
 }
+```
+
+## Queries
+Query are available using get parameters on model attributes.
+`games?players=1`.
+```json
+[
+  {
+    "name": "Red Dead Redemption 2",
+    "players": 1,
+    "_id": "5e18372d9781db4d055afaf9"
+  },
+  {
+    "name": "Horizon: Zero Dawn",
+    "players": 1,
+    "_id": "5e1837939781db4d055afafb"
+  }
+]
 ```
