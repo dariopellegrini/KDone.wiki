@@ -30,3 +30,12 @@ The result will be like this
   }
 ]
 ```
+
+To retrieve a single value call `games/:id`, i.e. `games/5e18372d9781db4d055afaf9`.
+```json
+{
+  "name": "Red Dead Redemption 2",
+  "players": 1,
+  "_id": "5e18372d9781db4d055afaf9"
+}
+```
