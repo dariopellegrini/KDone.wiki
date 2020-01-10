@@ -48,3 +48,21 @@ This configuration will give CRUD API at "games" endpoint
 - GET http://localhost:23146/games/:id returns the game with the specified id
 - PATCH http://localhost:23146/games/:id performs an update on the game with the specified id
 - DELETE http://localhost:23146/games/:id deletes the game with the specified id
+
+## Alernative start methods
+Instead that specify MongoDB URL in `startKDone`function, another start method is to use
+MongoDatabase instance from KMongo library. KDone uses KMongo as MongoDB driver.
+```kotlin
+val mongoDatabase = KMongo.createClient().getDatabase("database")
+startKDone(
+   port = System.getenv("PORT")?.toInt() ?: 23146,
+   mongoDatabase = mongoDatabase,
+   jwtConfig = JWTConfig(JWT.secret)) {
+}
+```
+Since KDone uses Ktor, it is possible to start KDone inside a Ktor configuration through `installKDone` function.
+```kotlin
+embeddedServer(Netty, port) {
+   installKDone(mongoURL, jwtConfig, closure)
+}.start(wait = true)
+```
