@@ -64,7 +64,7 @@ Query are available using get parameters on model attributes.
 ```
 
 ## Advanced query
-MongoDB queries are supported using `_query` GET parameter.
+MongoDB queries are supported using `_query` GET parameter.  
 For example `games?_query={$or:[{players:1}, {players:7}]}`.
 ```json
 [
