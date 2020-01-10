@@ -30,3 +30,12 @@ Body
    "name":"CTR Nitro Fueled"
 }
 ```
+
+Result
+```json
+{
+  "name": "CTR Nitro Fueled",
+  "players": 7,
+  "_id": "5e183d4333e63f6731d70b47"
+}
+```
