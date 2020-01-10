@@ -15,7 +15,6 @@ module<Game>("games")
 ```
 
 To add a Game document in MongoDB use an http POST request.  
-Body:
 
 Endpoint
 ```
@@ -30,8 +29,18 @@ POST
 Body
 ```json
 {
-   "name":"CTR",
-   "players":7
+    "name": "CTR",
+    "players": 7,
+    "_id": "5e183d4333e63f6731d70b47"
+}
+```
+
+Result
+```json
+{
+  "name": "Horizon: Zero Dawn",
+  "players": 1,
+  "_id": "5e1837939781db4d055afafb"
 }
 ```
 
