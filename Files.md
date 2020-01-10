@@ -44,6 +44,14 @@ module<Game>("games") {
 }
 ```
 
+### Local uploader
+If it's not necessary to save files in a storage system, KDone has `localUploader` function, which configures a specific folder that will contain uploaded files and a GET request to retrieve them.
+```kotlin
+module<Game>("games") {
+   uploader = localUploader("files-folder")
+}
+```
+
 ### Multipart request
 File uploads are performed using POST and PATCH multipart requests.  
 A ResourceFile object has in its JSON the information about URL and content-type
