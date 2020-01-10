@@ -63,6 +63,7 @@ startKDone(
 Since KDone uses Ktor, it is possible to start KDone inside a Ktor configuration through `installKDone` function.
 ```kotlin
 embeddedServer(Netty, port) {
-   installKDone(mongoURL, jwtConfig, closure)
+   installKDone(mongoURL, jwtConfig) {
+   }
 }.start(wait = true)
 ```
