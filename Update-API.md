@@ -12,7 +12,7 @@ Configure the module it's simply done by adding inside startKDone DSL
 module<Game>("games")
 ```
 
-To update a document call the endpoint `games/:id`using a PATCH request, with new attributes' values in its body.
+To update a document, call the endpoint `games/:id`using a PATCH request, with new attributes' values in its body.
 
 Endpoint
 ```
