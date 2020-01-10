@@ -1,0 +1,32 @@
+# Read API
+
+Once configured a module for a model, GET API will be available via http requests.
+
+For instance take this model as example
+```kotlin
+data class Game(
+    val name: String,
+    val players: Int?): Identifiable()
+```
+
+Configure the module it's simply done by adding inside startKDone DSL
+```kotlin
+module<Game>("games")
+```
+
+To read the list of games just call via http the endpoint `games`.
+The result will be like this
+```json
+[
+  {
+    "name": "Red Dead Redemption 2",
+    "players": 1,
+    "_id": "5e18372d9781db4d055afaf9"
+  },
+  {
+    "name": "Horizon: Zero Dawn",
+    "players": 1,
+    "_id": "5e1837939781db4d055afafb"
+  }
+]
+```
