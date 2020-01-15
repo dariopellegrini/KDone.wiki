@@ -113,7 +113,7 @@ userModule<User> {
 
 This will open a single API for signup and login. KDone will use e-mail provided e-mail provided as username and will recognise if that username is already sign up or not.
 
-Endpoint `facebook/access
+Endpoint `facebook/access`
 
 Method `POST`
 
