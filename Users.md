@@ -14,13 +14,7 @@ data class User(override var username: String,
 
 Inside `startKDone`function run
 ```kotlin
-startKDone(
-        port = System.getenv("PORT")?.toInt() ?: 23146,
-        mongoURL = "mongodb://localhost:27017/games",
-        jwtConfig = JWTConfig(JWT.secret)) {
-
-        userModule<User> {
-        }
+userModule<User> {
 }
 ```
 
