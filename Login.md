@@ -4,10 +4,7 @@ Once configured a `userModule` the Login API will be opened.
 
 Endpoint `users/auth/login`
 
-Method
-```
-POST
-```
+Method `POST`
 
 Body
 ```json
@@ -32,4 +29,10 @@ Result
 Header token
 ```
 Authorization: <token>
+```
+
+Authorization token is used to perform authenticated API calls with a Bearer token authentication.
+Every authenticated call must have this header
+```
+Authentication: Bearer <token>
 ```
