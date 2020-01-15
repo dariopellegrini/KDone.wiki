@@ -7,5 +7,5 @@
    * [Delete API](https://github.com/dariopellegrini/KDone/wiki/Delete-API)
 * [Files](https://github.com/dariopellegrini/KDone/wiki/Files) 
 * [Users](https://github.com/dariopellegrini/KDone/wiki/Users)
-   * [Roles and Authorizations](https://github.com/dariopellegrini/KDone/wiki/Ro*les-and-Authorizations)
+   * [Roles and Authorizations](https://github.com/dariopellegrini/KDone/wiki/Roles-and-Authorizations)
    * [Social login](https://github.com/dariopellegrini/KDone/wiki/Social-login)
