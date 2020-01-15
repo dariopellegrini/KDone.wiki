@@ -31,4 +31,4 @@ module<Game>("games") {
 }
 ```
 
-If authorizations are configured, each API request will be checked thought Bearer Authentication token. If authorization check is passed, the API call is performed normally. Otherwise a `401 Not authorized` error will be thrown.
+If authorizations are configured, each API request will be checked thought Bearer Authentication token. If authorization check is passed, the API call is performed normally. Otherwise a `401 Unauthorized` error will be thrown.
