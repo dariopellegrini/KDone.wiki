@@ -1,0 +1,8 @@
+ * [Home](https://github.com/dariopellegrini/KDone/wiki)
+ * [Getting started](https://github.com/dariopellegrini/KDone/wiki/Getting-started)
+ * [API](https://github.com/dariopellegrini/KDone/wiki/Creation-API)
+    * [Creation API](https://github.com/dariopellegrini/KDone/wiki/Creation-API)
+    * [Read API](https://github.com/dariopellegrini/KDone/wiki/Read-API)
+    * [Update API](https://github.com/dariopellegrini/KDone/wiki/Update-API)
+    * [Delete API](https://github.com/dariopellegrini/KDone/wiki/Delete-API)
+ * [Files](https://github.com/dariopellegrini/KDone/wiki)
