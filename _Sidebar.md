@@ -5,4 +5,4 @@
     * [Read API](https://github.com/dariopellegrini/KDone/wiki/Read-API)
     * [Update API](https://github.com/dariopellegrini/KDone/wiki/Update-API)
     * [Delete API](https://github.com/dariopellegrini/KDone/wiki/Delete-API)
- * [Files](https://github.com/dariopellegrini/KDone/wiki)
+ * [Files](https://github.com/dariopellegrini/KDone/wiki/Files)
