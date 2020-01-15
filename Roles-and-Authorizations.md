@@ -32,3 +32,36 @@ module<Game>("games") {
 ```
 
 If authorizations are configured, each API request will be checked thought Bearer Authentication token. If authorization check is passed, the API call is performed normally. Otherwise a `401 Unauthorized` error will be thrown.
+
+## User authorization
+User authorization works similarly to model authorization and, in addiction, needs for options that rules users' action upon other users. This is done using DSL as well.
+
+```kotlin
+userModule<User> {
+
+   authorizations {
+
+      // Guest can create a registered. In other words signup are permitted
+      guest.can {
+         registered(create)
+      }
+
+      // Registered can read other registered users users
+      registered.can {
+         registered(read)
+      }
+
+      // Users can read, update themselves
+      owner(read, update)
+
+      // Admin can create, read, update and delete registered users
+      // Admin can create, read, update and delete admin users
+      "admin".can {
+          registered(create, read, update, delete)
+          "admin".with(create, read, update, delete)
+      }
+   }
+}
+```
+
+If authorizations are configured, each user API request will be checked thought Bearer Authentication token. If authorization check is passed, the API call is performed normally. Otherwise a `401 Unauthorized` error will be thrown.
