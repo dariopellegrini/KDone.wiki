@@ -1,6 +1,6 @@
 # Roles and Authorizations
 
-A model which inherits from `KDoneUser` has a `role` attribute that represents user role.  
+A model which inherits from `KDoneUser` has a `role` attribute that represents user's role.  
 Using roles it's possible to manage different authorization levels on each model or user.
 
 ## Model authorization
