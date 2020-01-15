@@ -28,14 +28,18 @@ Body
    "nickname": "giovannigames"
 }
 ```
-
-Headers
+Request headers
 ```
 appleToken: <Apple token from sign in with Apple>
 appleId: <Apple ID from sign in with Apple>
 ```
 
-Result
+Result headers
+```
+Authorization: <token>
+```
+
+Result body
 ```json
 {
    "username":"giovanni.games@icloud.com",
