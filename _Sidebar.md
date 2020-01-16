@@ -9,3 +9,5 @@
 * [Users](https://github.com/dariopellegrini/KDone/wiki/Users)
    * [Roles and Authorizations](https://github.com/dariopellegrini/KDone/wiki/Roles-and-Authorizations)
    * [Social login](https://github.com/dariopellegrini/KDone/wiki/Social-login)
+* [Dates](https://github.com/dariopellegrini/KDone/wiki/Dates)
+* [Geolocation](https://github.com/dariopellegrini/KDone/wiki/Geolocation)
