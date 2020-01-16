@@ -20,10 +20,11 @@ userModule<User> {
 
 This opens API for authentication and CRUD on User model:
 
-- Login API
-- Create API
-- Get API
-- Patch API
-- Delete API
-- Logout API
+- Login API `users/auth/login`
+- Create API `users`
+- Get API `users`
+- Patch API `users`
+- Delete API `users`
+- Logout API for a single session `auth/logout`
+- Logout API for all sessions `auth/logout?all=true`
 
