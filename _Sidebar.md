@@ -7,6 +7,7 @@
    * [Delete API](https://github.com/dariopellegrini/KDone/wiki/Delete-API)
 * [Files](https://github.com/dariopellegrini/KDone/wiki/Files) 
 * [Users](https://github.com/dariopellegrini/KDone/wiki/Users)
+   * [JWT configuration](https://github.com/dariopellegrini/KDone/wiki/JWT-configuration)
    * [Roles and Authorizations](https://github.com/dariopellegrini/KDone/wiki/Roles-and-Authorizations)
    * [Social login](https://github.com/dariopellegrini/KDone/wiki/Social-login)
 * [Dates](https://github.com/dariopellegrini/KDone/wiki/Dates)
