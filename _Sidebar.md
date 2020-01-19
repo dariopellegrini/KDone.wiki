@@ -12,3 +12,4 @@
    * [Social login](https://github.com/dariopellegrini/KDone/wiki/Social-login)
 * [Dates](https://github.com/dariopellegrini/KDone/wiki/Dates)
 * [Geolocation](https://github.com/dariopellegrini/KDone/wiki/Geolocation)
+* [Routes actions](https://github.com/dariopellegrini/KDone/wiki/Routes-actions)
