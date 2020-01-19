@@ -10,6 +10,7 @@
    * [JWT configuration](https://github.com/dariopellegrini/KDone/wiki/JWT-configuration)
    * [Roles and Authorizations](https://github.com/dariopellegrini/KDone/wiki/Roles-and-Authorizations)
    * [Social login](https://github.com/dariopellegrini/KDone/wiki/Social-login)
+   * [Hash strategy](https://github.com/dariopellegrini/KDone/wiki/Hash-strategy)
 * [Dates](https://github.com/dariopellegrini/KDone/wiki/Dates)
 * [Geolocation](https://github.com/dariopellegrini/KDone/wiki/Geolocation)
 * [Routes actions](https://github.com/dariopellegrini/KDone/wiki/Routes-actions)
