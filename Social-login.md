@@ -1,7 +1,7 @@
 # Social login
 
 Login via password is not the only login supported by KDone.  
-Apple, Google and Facebook login are supported through ùserModule` DSL.
+Apple, Google and Facebook login are supported through `userModule` DSL.
 
 ## Apple
 
