@@ -13,7 +13,7 @@ userModule<User> {
 }
 ```
 
-This will open a single API for signup and login. KDone will use e-mail provided by Apple as username and will recognise if that username is already sign up or not.
+This will open a single API for signup and login. KDone will use e-mail provided by Apple as username and will recognise if that username is already signed up or not.
 
 Endpoint `apple/access`
 
@@ -62,7 +62,7 @@ userModule<User> {
 }
 ```
 
-This will open a single API for signup and login. KDone will use e-mail provided as username and will recognise if that username is already sign up or not.
+This will open a single API for signup and login. KDone will use e-mail provided as username and will recognise if that username is already signed up or not.
 
 Endpoint `google/access`
 
@@ -111,7 +111,7 @@ userModule<User> {
 }
 ```
 
-This will open a single API for signup and login. KDone will use e-mail provided e-mail provided as username and will recognise if that username is already sign up or not.
+This will open a single API for signup and login. KDone will use e-mail provided e-mail provided as username and will recognise if that username is already signed up or not.
 
 Endpoint `facebook/access`
 
