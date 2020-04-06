@@ -6,7 +6,7 @@ Using roles it's possible to manage different authorization levels on each model
 ## Model authorization
 
 Authorization are configure inside `module` DSL.  
-There are 3 type of permissions: `create`, `read`, `update` and `delete`.  
+There are different types of permissions: `create`, `read`, `update` and `delete`.  
 Roles can be customise and are represented by the `role` attribute in user model. Other than those, there are 3 standard roles:
 - `guest` represents the user not authenticated.
 - `registered` represents the generic authenticated user, without a specific role.
