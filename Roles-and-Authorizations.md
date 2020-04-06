@@ -26,7 +26,7 @@ module<Game>("games") {
 
       "admin".can(create, read, update, delete) // admin can create, read, update and delete all games
 
-      "officer".can(read, update) // officer can read and update games all games
+      "officer".can(read, update) // officer can read and update all games
    }
 }
 ```
