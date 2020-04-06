@@ -1,6 +1,6 @@
 # Hash strategy
 
-User's password are hashed by default using standard SHA512. This algorithm can be modified using `hashStrategy` configuration inside `userModule` DSL. It consists in 2 functions, one which creates the hash and one which checks if a password and an hash are verified together. This works for KDone password authentication.
+User's password are hashed by default using standard SHA512. This algorithm can be modified using `hashStrategy` configuration inside `userModule` DSL. It consists in 2 functions, one which creates the hash and one which checks if a password and an hash are verified together. This works for KDone's password authentication.
 
 ```kotlin
 userModule<User> {
