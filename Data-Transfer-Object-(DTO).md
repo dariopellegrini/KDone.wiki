@@ -16,7 +16,7 @@ Let's say we have API configured for this model:
 ```kotlin
 data class Game(
     val name: String,
-    val players: Int? = 1,
+    val players: Int?,
     val image: ResourceFile? = null): Identifiable()
 ```
 
