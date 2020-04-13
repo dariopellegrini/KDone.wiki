@@ -72,7 +72,7 @@ Now each KDone GET API for `Game` model will have the desired output.
 ### Create
 Create DTO works opposite from read one: it is possible to specify the input model of create APIs, in order to control the JSON parameters of POST calls.
 
-Again let's take as example `Game` class, defined previously.
+Again let's take as example `Game` class define previously.
 We would like to let POST specify only parameter `name`.  
 
 To do this start creating a model
