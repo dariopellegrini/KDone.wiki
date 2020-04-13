@@ -57,6 +57,7 @@ Inside `read` DSL is specified the rule used to go from `Game` to `GameOutput`. 
 ```kotlin
 dto {
    read<GameOutput>()
+}
 ```
 
 Now each KDone GET API for `Game` model will have the desired output.
