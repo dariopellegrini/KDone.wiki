@@ -14,7 +14,7 @@ repositories {
 
 Then import KDone dependency
 ```groovy
-implementation 'com.github.dariopellegrini:KDone:v0.1'
+implementation 'com.github.dariopellegrini:KDone:v0.5.1'
 ```
 
 ## Configuration
