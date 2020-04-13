@@ -54,6 +54,10 @@ dto {
 ```
 
 Inside `read` DSL is specified the rule used to go from `Game` to `GameOutput`. It is possible to omit the rule and KDone will try to make the transfer automatically, using the classes attributes' name.
+```kotlin
+dto {
+   read<GameOutput>()
+```
 
 Now each KDone GET API for `Game` model will have the desired output.
 ```json
