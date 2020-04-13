@@ -196,7 +196,7 @@ else if (userToken != null)
    else if (dtoForRegisteredUserIsPresent()) useRegisteredUserDTO()
    else useGlobalDTOIfPresent()
 else if (dtoForGuestUserIsPresent) useGuestUserDTO()
-else useGlobalDTOIfPresent()
+else useGlobalDTO()
 ```
 
 #### Create
@@ -208,10 +208,10 @@ else if (userToken != null)
    if (user.isOwnerOf(resource)) useDTOForOwner()
    else useGlobalDTOIfPresent()
 else if (dtoForGuestUserIsPresent) useGuestUserDTO()
-else useGlobalDTOIfPresent()
+else useGlobalDTO()
 ```
 
-### Update
+#### Update
 ```kotlin
 if (userRole != null)
    if (dtoIsPresentForRole(userRole)) useDTOForRole(userRole)
@@ -222,5 +222,5 @@ else if (userToken != null)
    else if (dtoForRegisteredUserIsPresent()) useRegisteredUserDTO()
    else useGlobalDTOIfPresent()
 else if (dtoForGuestUserIsPresent) useGuestUserDTO()
-else useGlobalDTOIfPresent()
+else useGlobalDTO()
 ```
