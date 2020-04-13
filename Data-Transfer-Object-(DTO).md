@@ -1,5 +1,5 @@
 KDone supports DTO pattern, that allows to control API's input and output data. It is possible to specify output model of read operations and input model of create and update operations.
-To configure DTO, add `dto` inside `module` configuration closure
+To configure DTO, add `dto` inside `module` configuration DSL
 
 ```kotlin
 module<Game>("games") {
