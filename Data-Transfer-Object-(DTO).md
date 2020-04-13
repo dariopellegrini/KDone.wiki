@@ -92,9 +92,109 @@ The rule is used to go from `GameInput` to `Game`.
 
 Like for read DTO, it is possible to omit the rule and let KDone perform an automatic transfer from `GameInput` to `Game` using classes attributes' names.
 
-Now POST supported body will be
+Now the new POST supported body will be
 ```json
 {
    "name":"Days Gone"
 }
+```
+
+### Update
+Similarly to create one, update DTO works on input, but doesn't need any rule. It only needs the input model that PATCH calls' body should have.
+
+Create the model
+```kotlin
+data class GameUpdate(val name: String)
+```
+
+Configure update DTO
+```
+dto {
+   update<GameUpdate>()
+}
+```
+
+Now each PATCH API should have body like
+```
+{
+   "name":"Days Gone"
+}
+```
+
+## Role based DTO
+It is possible to configure DTO for each role. This gives a more specific control on user's input and output, based on their roles.
+```kotlin
+
+// Guest DTO used when the call has no authorization Bearer token
+guest {
+   read<GameOutput> {
+      game ->
+     GameOutput(game.name)
+   }
+
+   create<GameInput>() {
+      gameInput ->
+      Game(gameInput.name, null, null)
+   }
+
+   update<GameUpdate>()
+}
+
+// Registered DTO used when the call has authorization Bearer token
+registered {
+   read<GameOutput> {
+      game ->
+      GameOutput(game.name, game.players)
+   }
+
+   create<GameInput> {
+      gameInput ->
+      Game(gameInput.name, gameInput.players, null)
+   }
+
+   update<GameUpdate>()
+}
+
+// Owner DTO used when user owns a specific resource
+// Owner doesn't need any create DTO, cause owner is assigned after creation
+owner {
+   read<GameOutput> {
+      game ->
+      GameOutput(game.name, game.players, game.image)
+   }
+
+   update<GameUpdateOwner>()
+}
+
+// Custom role DTO used when a user has this role
+"admin".dto {
+   read<GameOutput> {
+      game ->
+      GameOutput(game.name, game.players, game.image)
+   }
+
+   create<GameInput> {
+      gameInput ->
+      Game(gameInput.name, gameInput.players, gameInput.image)
+   }
+
+   update<GameUpdate>()
+}
+```
+
+### Priority
+If DTO authorization overlaps, KDone use priority algorithms.
+
+#### Read
+```kotlin
+if (userRole != null)
+   if (dtoIsPresentForRole(userRole)) useDTOForRole(userRole)
+   else if (user.isOwnerOf(resource)) useDTOForOwner()
+   else uselobalDTO()
+else if (userToken!= null)
+   if (user.isOwnerOf(resource)) useDTOForOwner()
+   else if(dtoForRegisteredUserIsPresent) useRegisteredUserDTO()
+   else useGlobalDTO()
+else if (dtoForGuestUserIsPresent) useGuestUserDTO()
+else useGlobalDTO()
 ```
