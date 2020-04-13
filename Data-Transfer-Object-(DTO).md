@@ -122,7 +122,7 @@ Now each PATCH API should have body like
 ```
 
 ## Role based DTO
-It is possible to configure DTO for each role. This gives a more specific control on user's input and output, based on their roles.
+It is possible to configure DTO for each user role. This gives a more specific control on user's input and output.
 ```kotlin
 
 // Guest DTO used when the call has no authorization Bearer token
