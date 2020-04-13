@@ -190,25 +190,25 @@ If DTO authorizations overlap, KDone use priority algorithms.
 if (userRole != null)
    if (dtoIsPresentForRole(userRole)) useDTOForRole(userRole)
    else if (user.isOwnerOf(resource)) useDTOForOwner()
-   else useGlobalDTO()
+   else useGlobalDTOIfPresent()
 else if (userToken != null)
    if (user.isOwnerOf(resource)) useDTOForOwner()
    else if (dtoForRegisteredUserIsPresent()) useRegisteredUserDTO()
-   else useGlobalDTO()
+   else useGlobalDTOIfPresent()
 else if (dtoForGuestUserIsPresent) useGuestUserDTO()
-else useGlobalDTO()
+else useGlobalDTOIfPresent()
 ```
 
 #### Create
 ```kotlin
 if (userRole != null)
    if (dtoIsPresentForRole(userRole)) useDTOForRole(userRole)
-   else useGlobalDTO()
+   else useGlobalDTOIfPresent()
 else if (userToken != null)
    if (user.isOwnerOf(resource)) useDTOForOwner()
-   else useGlobalDTO()
+   else useGlobalDTOIfPresent()
 else if (dtoForGuestUserIsPresent) useGuestUserDTO()
-else useGlobalDTO()
+else useGlobalDTOIfPresent()
 ```
 
 ### Update
@@ -216,11 +216,11 @@ else useGlobalDTO()
 if (userRole != null)
    if (dtoIsPresentForRole(userRole)) useDTOForRole(userRole)
    else if (user.isOwnerOf(resource)) useDTOForOwner()
-   else useGlobalDTO()
+   else useGlobalDTOIfPresent()
 else if (userToken != null)
    if (user.isOwnerOf(resource)) useDTOForOwner()
    else if (dtoForRegisteredUserIsPresent()) useRegisteredUserDTO()
-   else useGlobalDTO()
+   else useGlobalDTOIfPresent()
 else if (dtoForGuestUserIsPresent) useGuestUserDTO()
-else useGlobalDTO()
+else useGlobalDTOIfPresent()
 ```
