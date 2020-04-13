@@ -17,7 +17,7 @@ Let's say we have API configured for this model:
 data class Game(
     val name: String,
     val players: Int?,
-    val image: ResourceFile? = null): Identifiable()
+    val image: ResourceFile?): Identifiable()
 ```
 
 If we call a GET API, the result will be
