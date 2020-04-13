@@ -14,3 +14,4 @@
 * [Dates](https://github.com/dariopellegrini/KDone/wiki/Dates)
 * [Geolocation](https://github.com/dariopellegrini/KDone/wiki/Geolocation)
 * [Routes actions](https://github.com/dariopellegrini/KDone/wiki/Routes-actions)
+* [Data Transfer Object (DTO)](https://github.com/dariopellegrini/KDone/wiki/Data-Transfer-Object-(DTO))
