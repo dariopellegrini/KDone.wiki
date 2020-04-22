@@ -3,6 +3,7 @@ This e-mail contains a link that confirms users' e-mail.
 
 ### STMP Client
 In order to add the ability to send e-mail, it's necessary to  configure a SMTP Client. KDone embeds an SMTP client that can be configured with host and credentials. Port is 465 by default.
+
 ```kotlin
 val smtpClient = smtpClient(Email.host, Email.username, Email.password)
 ```
@@ -15,6 +16,7 @@ E-mail configuration has these parameters:
 - E-mail format configuration function, that lets to specify a specific e-mail format using e-mail confirmation link provided by KDone.
 
 Inside `userModule` DSL
+
 ```kotlin
 emailConfirmation(
    emailSender = smtpClient,
@@ -31,10 +33,11 @@ emailConfirmation(
       }
 ```
 
-This configuration will send an e-mail after users sign up, using username as e-mail address.
-The e-mail will contain a link like `https://site.com/users/auth/veryfy/<code>` that if opened will confirm user's e-mail address.
+This configuration will send an e-mail after user sign up, using username as e-mail address.
+The e-mail will contain a link like `https://site.com/users/auth/veryfy/<code>`, that, when open, will confirm user's e-mail address.
 
-By default e-mail confirmation is not mandatory to let user to perform login. It can be configured as mandatory in userModule DSL.
+By default e-mail confirmation is not mandatory in order to let users perform login. It can be configured as mandatory in userModule DSL.
+
 ```kotlin
 needsEmailConfirmation = true
 ```
