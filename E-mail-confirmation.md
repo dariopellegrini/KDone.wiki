@@ -13,7 +13,7 @@ E-mail configuration has these parameters:
 - SMTP client
 - Base URL of web server
 - Redirect URL, to which user will be redirect to (optional)
-- E-mail format configuration function, that lets to specify a specific e-mail format using e-mail confirmation link provided by KDone.
+- E-mail format configuration function, that lets to specify an e-mail format using e-mail confirmation link provided by KDone.
 
 Inside `userModule` DSL
 
