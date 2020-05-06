@@ -85,3 +85,8 @@ For example `games?_query={$or:[{players:1}, {players:7}]}`.
   }
 ]
 ```
+
+This feature can be disabled in `module` DSL.
+```kotlin
+mongoQueriesEnabled = false
+```
