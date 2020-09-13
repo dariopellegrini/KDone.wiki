@@ -4,7 +4,7 @@ Login via password is not the only login supported by KDone.
 Apple, Google and Facebook login are supported through `userModule` DSL.
 
 ## Apple
-
+> This works only with iOS apps that implements Sign in with Apple.
 In order to configure login with Apple, app [bundle ID](https://developer.apple.com/documentation/appstoreconnectapi/bundle_ids) must be specified in `apple` configuration function inside the DSL function.
 
 ```kotlin
