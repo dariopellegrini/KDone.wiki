@@ -183,7 +183,7 @@ owner {
 ```
 
 ### Priority
-If DTO authorizations overlap, KDone use priority algorithms.
+If DTO authorizations overlap, KDone uses priority algorithms.
 
 #### Read
 ```kotlin
