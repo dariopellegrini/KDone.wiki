@@ -46,7 +46,7 @@ userModule<User> {
          registered(create)
       }
 
-      // Registered can read other registered users users
+      // Registered can read other registered users
       registered.can {
          registered(read)
       }
