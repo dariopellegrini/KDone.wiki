@@ -33,7 +33,7 @@ If we call a GET API, the result will be
   }
 ```
 
-Now we would like to specify a custom model for GET APIs, different by the previous one, such as the output has only `name` and `players` parameters.
+Now we would like to specify a custom model for GET APIs, different from the previous one, such as the output has only `name` and `players` parameters.
 
 This can be achieved configuring KDone DTO.
 
