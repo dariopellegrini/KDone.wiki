@@ -1,7 +1,7 @@
-KDone let to configure privacy consents that users can compile, read and update,
+KDone lets to configure privacy consents that users can compile, read and update,
 
 ### Paragraphs
-Privacy contents are made by paragraph. Each paragraph can represents only test or a possible selection for user, typically to express a consent on a privacy aspect (i.e. terms and conditions consent).  
+Privacy contents are made by paragraphs. Each paragraph can represents only test or a possible selection for user, typically to express a consent on a privacy aspect (i.e. terms and conditions consent).  
 To activate privacy feature on a user, add privacy configuration inside `userModule` DSL.
 ```kotlin
 privacy(
@@ -28,7 +28,7 @@ privacy(
 ### Endpoints
 This configuration will open the endpoints necessary to let users to create, read and update their privacy preferences. All endpoints are authenticated by user's token.
 - `privacy/contents`, GET request that shows all paragraphs.
-- `user/privacy`, POST request that create privacy preferences. It returns error if privacy preferences for that user already exists.  
+- `user/privacy`, POST request that create privacy preferences. It returns error if user's privacy preferences already exists.  
 The body required by this endpoint is a JSON array that contains users' response for every selectable paragraph. Each response is identified by the paragraph key specified in configuration.
 ```kotlin
 {
