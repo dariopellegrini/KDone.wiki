@@ -24,3 +24,27 @@ privacy(
    paragraph("Privacy end", "End of privacy", "privacy_end")
 )
 ```
+
+### Endpoints
+This configuration will open the endpoints necessary to let users to create, read and update their privacy preferences.
+- `privacy/contents`, GET request that shows all paragraphs.
+- `user/privacy`, POST request that create privacy preferences. It returns error if privacy preferences for that user already exists.  
+The body required by this endpoint is a JSON array that contains users' response for every selectable paragraph. Each response is identified by the paragraph key specified in configuration.
+```kotlin
+{
+	"preferences":[
+		{
+			"key":"privacy1",
+			"accepted":true
+		},
+		{
+			"key":"privacy2",
+			"accepted":true
+		},
+		{
+			"key":"privacy3",
+			"accepted":true
+		}
+	]
+}
+```
