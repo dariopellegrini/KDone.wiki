@@ -1,0 +1,35 @@
+KDone supports OTP (One-time password).
+
+### Configure one or more senders
+An OTP systems needs a system capable to send access codes to users. To create one simply create a class which implements `UserSender` interface. This interface rehires just a method which takes as argument the user and the OTP code. In its implementation the sending logic must be implemented.
+
+```kotlin
+class SMSSender(val smsProviderKey: String): UserSender<User> {
+    override suspend fun send(user: User, message: String) {
+        SMSProvider.send(message, user.number, smsProviderKey)
+    }
+}
+```
+
+### Add OTP to KDone configuration
+With at least a sender it's possible to activate OTP simply doing
+```kotlin
+val senderSMS = SMSSender("SMSSenderKey")
+val senderEmail = EmailSender()
+
+otp(senderSMS, senderEmail)
+```
+
+### Endpoint
+After OTP configuration there will be these endpoints.
+
+* `users/otp/access`, POST which takes as input user's parameters (JSON or Multipart Form Data). This endpoint will create the user if not 
+exists and send the OTP access code though the senders specified in OTP configuration.
+* `users/otp/access/registered`, POST which requires a JSON body with username value and send the OTP through senders. If username does not exists returns an error.
+* `users/otp/login`, POST which let users login using username and OTP code. Thery should be sent in a JSON inside request's body.
+```json
+{
+	"username":"info@email.com",
+	"password":"ykbVjS"
+}
+```
