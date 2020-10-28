@@ -14,6 +14,7 @@
    * [E-mail confirmation](https://github.com/dariopellegrini/KDone/wiki/E%E2%80%90mail-confirmation)
    * [Password recovery](https://github.com/dariopellegrini/KDone/wiki/Password-recovery)
    * [One-time password](https://github.com/dariopellegrini/KDone/wiki/OTP)
+   * [Privacy preferences](https://github.com/dariopellegrini/KDone/wiki/Privacy-preferences)
 * [Dates](https://github.com/dariopellegrini/KDone/wiki/Dates)
 * [Geolocation](https://github.com/dariopellegrini/KDone/wiki/Geolocation)
 * [Routes actions](https://github.com/dariopellegrini/KDone/wiki/Routes-actions)
