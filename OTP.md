@@ -33,3 +33,27 @@ exists and send the OTP access code though the senders specified in OTP configur
 	"password":"ykbVjS"
 }
 ```
+
+### Code generation
+OTP configuration accept a function in order to generate a OTP code.
+```kotlin
+otp(otpSender,
+      codeGenerator = { randomString(6) }
+)
+```
+
+If not specified a codeGenerator function, KDone will generate a 5 digits random string as OTP.
+
+### E-mail sender
+KDone has a build in Email sender, to send email. It takes as arguments a SMTP client, sender info of the sent e-mail, object of the message and a closure to compose and send the e-mail content using generated OTP code.
+```kotlin
+val otpSender = EmailSender<User>(smtpClient, "Info" to "info2@s4win.com", "One Time Password") {
+                    code ->
+                """
+                    Il codice di conferma per accedere è
+                    $code
+                """.trimIndent()
+            }
+
+otp(orpSender)
+```
