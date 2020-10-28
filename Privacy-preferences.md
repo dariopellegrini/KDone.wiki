@@ -48,3 +48,8 @@ The body required by this endpoint is a JSON array that contains users' response
    ]
 }
 ```
+- `privacy/me`, PATCH which let users update their privacy with the same body used with privacy preferences creation request.
+- `privacy/me`, GET which gives the list of paragraphs with the current user responses.
+- `user/privacy/filled`, GET which respond 204 if user has already compiled privacy or 423 if user has not compiled privacy yet.
+
+> All these API needs a valid token
