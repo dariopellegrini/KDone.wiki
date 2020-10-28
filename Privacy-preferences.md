@@ -1,4 +1,4 @@
-KDone let to configure privacy consents that users can compile, read and update.
+KDone let to configure privacy consents that users can compile, read and update,
 
 ### Paragraphs
 Privacy contents are made by paragraph. Each paragraph can represents only test or a possible selection for user, typically to express a consent on a privacy aspect (i.e. terms and conditions consent).  
@@ -26,7 +26,7 @@ privacy(
 ```
 
 ### Endpoints
-This configuration will open the endpoints necessary to let users to create, read and update their privacy preferences.
+This configuration will open the endpoints necessary to let users to create, read and update their privacy preferences. All endpoints are authenticated by user's token.
 - `privacy/contents`, GET request that shows all paragraphs.
 - `user/privacy`, POST request that create privacy preferences. It returns error if privacy preferences for that user already exists.  
 The body required by this endpoint is a JSON array that contains users' response for every selectable paragraph. Each response is identified by the paragraph key specified in configuration.
@@ -51,5 +51,3 @@ The body required by this endpoint is a JSON array that contains users' response
 - `privacy/me`, PATCH which let users update their privacy with the same body used with privacy preferences creation request.
 - `privacy/me`, GET which gives the list of paragraphs with the current user responses.
 - `user/privacy/filled`, GET which respond 204 if user has already compiled privacy or 423 if user has not compiled privacy yet.
-
-> All these API needs a valid token
