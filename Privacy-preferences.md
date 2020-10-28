@@ -32,19 +32,19 @@ This configuration will open the endpoints necessary to let users to create, rea
 The body required by this endpoint is a JSON array that contains users' response for every selectable paragraph. Each response is identified by the paragraph key specified in configuration.
 ```kotlin
 {
-	"preferences":[
-		{
-			"key":"privacy1",
-			"accepted":true
-		},
-		{
-			"key":"privacy2",
-			"accepted":true
-		},
-		{
-			"key":"privacy3",
-			"accepted":true
-		}
-	]
+   "preferences":[
+      {
+         "key":"privacy1",
+         "accepted":true
+      },
+      {
+         "key":"privacy2",
+         "accepted":true
+      },
+      {
+         "key":"privacy3",
+         "accepted":true
+      }
+   ]
 }
 ```
