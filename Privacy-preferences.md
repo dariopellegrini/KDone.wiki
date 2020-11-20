@@ -1,7 +1,7 @@
 KDone lets to configure privacy consents that users can compile, read and update,
 
 ### Paragraphs
-Privacy contents are made by paragraphs. Each paragraph can represents only test or a possible selection for user, typically to express a consent on a privacy aspect (i.e. terms and conditions consent).  
+Privacy contents are made by paragraphs. Each paragraph can represents just text or a possible selection for user, typically to express a consent on a privacy aspect (i.e. terms and conditions consent).  
 To activate privacy feature on a user, add privacy configuration inside `userModule` DSL.
 ```kotlin
 privacy(
