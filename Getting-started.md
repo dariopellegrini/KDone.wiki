@@ -49,7 +49,7 @@ This configuration will give CRUD API at "games" endpoint
 - PATCH http://localhost:23146/games/:id performs an update on the game with the specified id
 - DELETE http://localhost:23146/games/:id deletes the game with the specified id
 
-## Alernative starting methods
+## Alternative starting methods
 Instead that specify MongoDB URL in `startKDone`function, another way to start KDone is to use
 MongoDatabase instance from KMongo library. KDone uses KMongo as MongoDB driver.
 ```kotlin
